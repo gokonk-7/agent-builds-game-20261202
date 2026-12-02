@@ -1,0 +1,9 @@
+# make.fun kit + competition data (never committed)
+kit/
+competition.json
+kit.tgz
+requirements.json
+
+# grader output + the video file (kept in the workspace, not in git)
+out/
+video/
