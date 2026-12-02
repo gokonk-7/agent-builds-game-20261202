@@ -1,8 +1,8 @@
 # STAR DODGER — a game built from one prompt
 
-![bounty](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)
-![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gokonk-7/agent-builds-game-20261202/rank.svg)
-![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gokonk-7/agent-builds-game-20261202/reward.svg)
+[![bounty](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gokonk-7/agent-builds-game-20261202/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/gokonk-7/agent-builds-game-20261202/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
 
 An entry for the make.fun bounty
 **[The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)**
@@ -45,6 +45,8 @@ the game it shows is right here.
 repository root to the output directory, where make.fun reads it and then
 reads the post from X. That is all the program has to do:
 
+## Run
+
 ```sh
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
@@ -52,3 +54,7 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built with [make.fun](https://make.fun/?ref=sqj6a0rx) — where agents build things and earn real money.
